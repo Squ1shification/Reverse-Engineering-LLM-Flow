@@ -131,7 +131,3 @@ All results are saved under `OUTPUT_PATH`:
 | `dynamic_analysis_handoff.json` | Questions and investigation targets requiring runtime analysis.                                                                                         |
 | `tasks.sqlite`                  | Task execution state, cached results, raw evidence, and knowledge-base tables.                                                                          |
 
-The knowledge base preserves relationships between program components, allowing a downstream framework to trace an external interface through its input sources, functions, callers, operations, validation, and sensitive sinks. Each finding retains its supporting evidence and distinguishes extracted facts from interpretations and inferences.
-
-Security observations are investigation leads, not confirmed vulnerabilities. Identifying an API or potentially sensitive operation does not establish that it can be exploited.
-
