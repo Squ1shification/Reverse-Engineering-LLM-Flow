@@ -1,4 +1,4 @@
-# Reverse Engineering Assembly Line
+# Reverse Engineering LLM Flow
 
 A provider-agnostic, static reverse-engineering framework for reconstructing how a binary works. It processes a target through 15 predefined assembly lines containing approximately 1,380 individual operations, covering everything from initial binary characterization and Ghidra artifact extraction to function reconstruction, control-flow analysis, security investigation, and knowledge-base generation.
 
